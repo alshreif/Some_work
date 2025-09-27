@@ -1,0 +1,589 @@
+/* start global rules */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -ms-box-sizing: border-box;
+  -o-box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+  color: black;
+  cursor: pointer;
+}
+li {
+  list-style: none;
+}
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+/* End global rules */
+/* start glabal variables */
+:root {
+  --mainback: #ffffff;
+}
+/* End glabal variables */
+/* Start global classes */
+.center-flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.center-position {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -o-transform: translate(-50%, -50%);
+}
+.circle-100 {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+}
+.circle-200 {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+}
+.arrow {
+  position: relative;
+  width: 200px;
+  height: 60px;
+  line-height: 60px;
+  text-align: center;
+  font-weight: bold;
+  color: whitesmoke;
+  background-color: #ff5722;
+  margin: 20px auto;
+}
+.top::after {
+  content: "";
+  position: absolute;
+  left: calc(50% - 10px);
+  top: calc(0% - 20px);
+  border: 10px solid;
+  border-color: transparent transparent #ff5722 transparent;
+}
+.bottom::after {
+  content: "";
+  position: absolute;
+  left: calc(50% - 10px);
+  top: 100%;
+  border: 10px solid;
+  border-color: #ff5722 transparent transparent transparent;
+}
+.right::after {
+  content: "";
+  position: absolute;
+  left: 100%;
+  top: calc(50% - 10px);
+  border: 10px solid;
+  border-color: transparent transparent transparent #ff5722;
+}
+.left::after {
+  content: "";
+  position: absolute;
+  left: calc(0% - 20px);
+  top: calc(50% - 10px);
+  border: 10px solid;
+  border-color: transparent #ff5722 transparent transparent;
+}
+.container {
+  padding: 1rem 20rem;
+  margin: 0 auto;
+  font-family: "Roboto", sans-serif;
+}
+/* End glabal classes */
+/* start header classes */
+header {
+  width: 100%;
+  min-height: 65px;
+  background-color: #fdf2f5;
+  opacity: 0.99;
+  position: fixed;
+  z-index: 666666;
+}
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container nav ul {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  font-family: Inter, sans-serif;
+  font-weight: 600;
+  font-size: 17px;
+}
+.container nav ul li a {
+  color: #000;
+}
+.container nav ul li:nth-of-type(2) a {
+  color: #e48b8d;
+}
+.container nav ul li:hover > a {
+  color: #e48b8d;
+}
+/* End header classes */
+/* Start hero section classes */
+section.hero {
+  width: 100%;
+  height: 85vh;
+  background-image: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    url(../images/new-min.jpg);
+  background-size: cover;
+  background-position: center;
+}
+.hero .container .welcom {
+  display: flex;
+  flex-flow: column;
+  align-content: center;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  width: 550px;
+  height: 350px;
+  text-align: center;
+  background-color: #fff;
+  color: #000;
+  margin-top: 20%;
+  padding: 2rem 3.5rem;
+}
+.hero .container .welcom h1 {
+  margin-top: -20px;
+  font-weight: 700;
+  font-size: 4.5rem;
+}
+.hero .container .welcom p {
+  margin-top: -40px;
+  font-weight: 400;
+  font-size: 1.125rem;
+}
+.hero .container .welcom p span {
+  display: block;
+  width: 57px;
+  height: 2px;
+  margin-left: 107px;
+  background-color: #000;
+}
+.hero .container .welcom p a:hover + span {
+  background-color: #e48b8d;
+}
+section.hero div.welcom button.hero-btn {
+  background-color: #f0c5ce;
+  padding: 20px;
+  width: 200px;
+  height: 70px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 10px;
+  border-radius: 40px;
+  -webkit-border-radius: 40px;
+  -moz-border-radius: 40px;
+  -ms-border-radius: 40px;
+  -o-border-radius: 40px;
+}
+section.hero div.welcom button.hero-btn > a {
+  color: #a26773;
+}
+section.hero div.welcom button.hero-btn:hover {
+  background-color: #e49697;
+}
+/* End hero section classes */
+/* Start about section classes */
+section.about .container {
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+  align-content: center;
+  align-items: baseline;
+}
+.about .container .one,
+.about .container .two {
+  display: flex;
+  justify-content: space-between;
+  gap: 65px;
+  padding: 4rem;
+}
+.one .img img,
+.two .img img {
+  width: 450px;
+  height: 600px;
+  object-fit: cover;
+}
+.one .text {
+  margin: 10% 0;
+}
+.container .one .text h2,
+.two .text h2 {
+  font-size: 3.75rem;
+  width: 500px;
+}
+.container .one .text p,
+.two .text p {
+  width: 600px;
+  font-size: 1.125rem;
+  margin: 30px 0;
+  line-height: 2;
+}
+.one .text p > span {
+  display: block;
+  width: 57px;
+  height: 2px;
+  margin-left: 302px;
+  margin-top: -5px;
+  background-color: #000;
+}
+.one .text p a:hover + span {
+  background-color: #e48b8d;
+}
+.about .container button.btn {
+  background-color: #f0c5ce;
+  padding: 20px;
+  width: 200px;
+  height: 70px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 10px;
+  border-radius: 40px;
+  -webkit-border-radius: 40px;
+  -moz-border-radius: 40px;
+  -ms-border-radius: 40px;
+  -o-border-radius: 40px;
+}
+.about .container button.btn > a {
+  color: #a26773;
+}
+.about .container button.btn:hover {
+  background-color: #e49697;
+}
+.two .text span {
+  display: block;
+  width: 100px;
+  height: 10px;
+  margin-bottom: 20px;
+  background-color: #f0c5ce;
+}
+.two .text p {
+  width: 500px;
+}
+.two img {
+  width: 550px;
+  height: 450px;
+}
+/* End about section classes */
+/* Start services section classes */
+section.services {
+  background-color: #fbf0f2;
+}
+.services .container {
+  display: flex;
+  flex-direction: column;
+  gap: 165px;
+}
+.container .cont-1 .text {
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  text-align: center;
+}
+.services .cont-1 .text h2 {
+  font-size: 3.75rem;
+  font-weight: 700;
+  margin-top: 30px;
+}
+.services .cont-1 .text p {
+  font-size: 1.125rem;
+  width: 600px;
+  margin-top: 30px;
+  line-height: 2;
+}
+.container .cont-1 .creators {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 25px;
+  margin: 30px 0;
+}
+.creators > div {
+  display: flex;
+  flex-flow: column;
+  width: 350px;
+  height: 350px;
+  padding: 40px 20px;
+  background-color: #fff;
+  border-radius: 30px;
+  -webkit-border-radius: 30px;
+  -moz-border-radius: 30px;
+  -ms-border-radius: 30px;
+  -o-border-radius: 30px;
+}
+.creators > div > div {
+  display: flex;
+  justify-content: space-between;
+}
+.creators > div > div h3 {
+  letter-spacing: 2px;
+  margin-left: 40px;
+  position: relative;
+}
+.creators > div > div h3::before {
+  content: ' " ';
+  position: absolute;
+  top: -40px;
+  left: -60px;
+  font-size: 10rem;
+  font-weight: 700;
+  color: #f0c5ce;
+  opacity: 0.5;
+  font-style: italic;
+}
+.creators > div p {
+  font-size: 1.125rem;
+  font-style: italic;
+  letter-spacing: 1px;
+  line-height: 2;
+  text-align: right;
+  margin-top: 50px;
+}
+.cont-1 .creators img {
+  width: 80px;
+  height: 80px;
+  margin-top: -20px;
+  zoom: 1;
+  object-fit: fill;
+  border: 6px solid #e48b8d;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+}
+.creators .cont-2 {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+}
+.creators .cont-2 .text {
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  text-align: center;
+}
+.services .container .cont-2 .text h2 {
+  display: block;
+  text-align: center;
+  font-size: 3.75rem;
+  font-weight: 700;
+  margin-top: 30px;
+}
+.services .container .cont-2 .text p {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 60px;
+  font-size: 1.125rem;
+  letter-spacing: 0.5px;
+}
+.services .container .form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  gap: 40px;
+}
+.services .container .form .inputs {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+.services .container .form .inputs .name-input,
+.services .container .form .inputs .email-input {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.services .container .form .inputs .name-input > input,
+.services .container .form .inputs .email-input > input {
+  width: 300px;
+  height: 45px;
+  outline: none;
+  border: none;
+  padding: 20px;
+  border-radius: 30px;
+  -webkit-border-radius: 30px;
+  -moz-border-radius: 30px;
+  -ms-border-radius: 30px;
+  -o-border-radius: 30px;
+}
+::placeholder {
+  opacity: 0.5;
+}
+.services .container .form input[type="button"] {
+  width: 700px;
+  padding: 15px;
+  cursor: pointer;
+  background-color: #f0c5ce;
+  color: #a26773;
+  font-size: 1.5rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 30px;
+  -webkit-border-radius: 30px;
+  -moz-border-radius: 30px;
+  -ms-border-radius: 30px;
+  -o-border-radius: 30px;
+}
+.services .container .form input[type="button"]:hover {
+  background-color: #e49697;
+}
+.services .container .global-locat {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  gap: 60px;
+  margin-top: 60px;
+  text-align: center;
+}
+.global-locat div h4 {
+  line-height: 2;
+  letter-spacing: 1px;
+}
+.global-locat div p:first-of-type {
+  margin-top: 10px;
+}
+.global-locat div p:last-of-type {
+  margin-bottom: 20px;
+}
+.global-locat div p {
+  letter-spacing: 0.5px;
+  line-height: 2;
+}
+/* End services section classes */
+.map iframe {
+  width: 100%;
+  height: 50vh;
+  border: none;
+  margin-bottom: -5px;
+}
+/* Start footer classes  */
+footer .cont {
+  background-color: #58595b;
+  /* margin-top: 80px; */
+  padding: 70px 120px;
+  color: white;
+  scroll-snap-stop: normal;
+  width: 100%;
+  height: 50vh;
+}
+.container .footer {
+  display: flex;
+  height: 234px;
+  gap: 40px;
+  justify-content: space-between;
+}
+.container .footer img {
+  object-fit: contain;
+}
+.footer .logo {
+  display: flex;
+  flex-flow: column wrap;
+  margin-top: -10px;
+}
+.footer .logo .img {
+  width: 132px;
+  margin-bottom: 10px;
+}
+.footer .logo .imgs {
+  display: flex;
+  width: 200px;
+  height: 24px;
+  gap: 20px;
+}
+.footer .logo .imgs img {
+  width: 24px;
+  height: 24px;
+}
+.footer .services {
+  display: flex;
+  flex-flow: column wrap;
+  gap: 24px;
+}
+.footer h4 {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.footer div p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.footer .about {
+  display: flex;
+  flex-flow: column wrap;
+  gap: 24px;
+}
+.footer .contact {
+  display: flex;
+  flex-flow: column wrap;
+  gap: 24px;
+}
+.footer .contact div {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+.footer .contact div img {
+  width: 16px;
+  height: 16px;
+}
+footer .container span {
+  display: block;
+  width: 1200px;
+  height: 1px;
+  background-color: white;
+  margin: 0px 0 24px;
+}
+.container .copy-right {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: bottom;
+}
+/* End footer classes  */
